@@ -22,7 +22,7 @@ videoSection:
   heading: Why publish with Lever Press?
 catalogSection:
   heading: Lever Press Spring 2027 Catalog
-  catalogImage: assets/spring2027_leverpress_catalog.png
+  catalogImage: /assets/spring2027_leverpress_catalog.png
   catalogPdf: <a class="btn btn-primary"
     href="/assets/spring2027_leverpress_catalog.pdf">Spring 2027 Catalog</a>
 mapSection:
