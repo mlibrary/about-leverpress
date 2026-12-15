@@ -26,13 +26,13 @@ The Editorial Board is responsible for overseeing the acquisition, review, and d
 
 **Current Editorial Board members:**
 
-* Mackenzie Cooley, Hamilton College
-* Kathryne Corbin, Haverford College (chair)
+* Mackenzie Cooley, Hamilton College (chair)
 * Dustin Dixon, Grinnell College
 * Aviva Dove-Viebahn, Arizona State University
 * V﻿incent Haddad, Central State University
+* Alice Lesnick, Bryn Mawr College
 * Jonson Miller, Drexel University
-* Fernando Nascimento, Bowdoin College
+* Devin Proctor, Elon University
 
 **Standing**
 
@@ -46,16 +46,15 @@ The Oversight Committee is responsible for overall strategic guidance of the Lev
 
 **Current Oversight Committee members:**
 
-* Mark Christel, Librarian of the College, Grinnell College
+* Taylor Davis-Van Atta, Digital Initiatives and Scholarly Communications Librarian, Macalester College
+* Shay Foley, Director of Resource and Digital Strategies, Hamilton College
 * Lisa Forrest, The Leland M. Park Director of the Davidson College Library, Davidson College
 * C﻿hris Hollister, Head of Scholarly Communication, University at Buffalo (SUNY)
-* Anne Houston, Director of Libraries and College Librarian, McCabe Library, Swarthmore College (Treasurer)
 * N﻿orm Medeiros, Librarian of the College, Haverford College
 * Lev Rickards, Assistant Dean, Collections & Scholarly Communication, Santa Clara University Library, Santa Clara University (Chair)
 * R﻿obin Sinn, Interim Associate University Librarian and Director of Collections and Open Strategies, Iowa State University
-* Kevin Smith, Director of the Colby Libraries, Colby College
 * Stephen Sturgeon, Head Librarian, Collections, Boston College
-* Luke Vilelle, University Librarian,  Wyndham Robertson Library, Hollins University (Past Chair)
+* Luke Vilelle, University Librarian, Hollins University (Treasurer)
 * Rachel Walton, Head of Library Digital Strategies & Scholarly Communication, Rollins College
 
 **Standing**
@@ -128,7 +127,6 @@ Lever Press titles are made available under Creative Commons (CC) licenses to ma
 * DePauw University
 * Grinnell College
 * Hamilton College
-* Hampshire College
 * Harvey Mudd College
 * H﻿averford College
 * Hollins University
@@ -136,6 +134,7 @@ Lever Press titles are made available under Creative Commons (CC) licenses to ma
 * Keck Graduate Institute
 * Knox College
 * Lafayette College
+* Lancaster University (UK) 
 * Macalester College
 * Norwich University
 * Pitzer College
