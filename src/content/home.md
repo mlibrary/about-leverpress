@@ -21,10 +21,10 @@ videoSection:
     picture-in-picture" allowfullscreen></iframe>
   heading: Why publish with Lever Press?
 catalogSection:
-  heading: Lever Press Seasonal Catalog
-  catalogImage: /assets/fall26-cover.jpg
+  heading: Lever Press Spring 2027 Catalog
+  catalogImage: assets/spring2027_leverpress_catalog.png
   catalogPdf: <a class="btn btn-primary"
-    href="/assets/lever-press-fall-2026-catalog-1-.pdf">Fall 2026 Catalog</a>
+    href="/assets/spring2027_leverpress_catalog.pdf">Spring 2027 Catalog</a>
 mapSection:
   description: Learn about our impact with real-time mapping of views and
     downloads of our published content that occurred over the previous four
