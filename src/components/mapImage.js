@@ -6,7 +6,7 @@ const MapImage = ({mapImage}) => {
     <div>
     <h2>{mapImage.heading}</h2>
     <a href="/impact">
-      <figure><img src={mapImage} alt="Image of a map of the world with red pins in specific locations that denote where views of Lever Press titles originated from." className="map-image"/></figure>
+      <figure><img className="img-fluid" src={mapImage.mapImage} alt="Image of a map of the world with red pins in specific locations that denote where views of Lever Press titles originated from."/></figure>
       <p>{mapImage.description}</p>
     </a>
     </div>

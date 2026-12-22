@@ -87,24 +87,14 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
       })
     }
 
-    if (node.frontmatter.catalogImage) {
-      console.log("OLDPATH", node.frontmatter.catalogImage)
-      console.log("FIXPATH", node.frontmatter.catalogImage.replace(/^.*assets/, "/assets"))
-      createNodeField({
-        node,
-        name: `catalogImage`,
-        value: node.frontmatter.catalogImage.replace(/^.*assets/, "/assets")
-      })
+    const catalogImage = node.frontmatter.catalogSection?.catalogImage
+    if (catalogImage) {
+      createNodeField({ node, name: `catalogImage`, value: catalogImage.replace(/^.*assets/, "/assets") })
     }
 
-    if (node.frontmatter.catalogPdf) {
-      console.log("OLDPATH", node.frontmatter.catalogPdf)
-      console.log("FIXPATH", node.frontmatter.catalogPdf.replace(/^.*assets/, "/assets"))
-      createNodeField({
-        node,
-        name: `catalogPdf`,
-        value: node.frontmatter.catalogPDF.replace(/^.*assets/, "/assets")
-      })
+    const mapImage = node.frontmatter.mapSection?.mapImage
+    if (mapImage) {
+      createNodeField({ node, name: `mapImage`, value: mapImage.replace(/^.*assets/, "/assets") })
     }
 
     const value = createFilePath({ node, getNode });
@@ -114,4 +104,15 @@ exports.onCreateNode = ({ node, actions, getNode }) => {
       value,
     });
   }
+}
+
+exports.createSchemaCustomization = ({ actions }) => {
+  actions.createTypes(`
+    type MarkdownRemarkFrontmatterMapSection {
+      mapImage: String
+    }
+    type MarkdownRemarkFrontmatterCatalogSection {
+      catalogImage: String
+    }
+  `)
 }

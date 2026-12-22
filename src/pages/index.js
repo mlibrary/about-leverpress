@@ -15,6 +15,10 @@ import Catalog from "../components/catalog"
 export const IndexQuery = graphql`
 query {
   home: markdownRemark(frontmatter: { templateKey: { eq: "home-page" } }) {
+    fields {
+      catalogImage
+      mapImage
+    }
     frontmatter {
       taglineSection {
         text
@@ -33,23 +37,11 @@ query {
       mapSection {
         heading
         description
-        mapImage {
-          childImageSharp {
-            fluid {
-              ...GatsbyImageSharpFluid
-            }
-          }
-        }
+        mapImage
       }
       catalogSection {
         heading
-        catalogImage {
-          childImageSharp {
-            fluid {
-              ...GatsbyImageSharpFluid
-            }
-          }
-        }
+        catalogImage
         catalogPdf
       }
     }
@@ -58,10 +50,7 @@ query {
     filter: {
       frontmatter: { templateKey: { eq: "book" } }
     },
-    sort: {
-      fields: frontmatter___orderOnPage,
-      order: ASC
-    }
+    sort: { frontmatter: { orderOnPage: ASC } }
   ) {
     edges {
       node {
@@ -84,10 +73,7 @@ query {
     filter: {
       frontmatter: { templateKey: { eq: "news" } }
     },
-    sort: {
-      fields: frontmatter___date,
-      order: DESC
-    },
+    sort: { frontmatter: { date: DESC } },
     limit: 3
   ) {
     edges {
@@ -112,8 +98,8 @@ const IndexPage = ({data}) => {
   const tagline = data.home.frontmatter.taglineSection
   const newsletter = data.home.frontmatter.newsletterSection
   const video = data.home.frontmatter.videoSection
-  const map = data.home.frontmatter.mapSection
-  const catalog = data.home.frontmatter.catalogSection
+  const map = { ...data.home.frontmatter.mapSection, mapImage: data.home.fields.mapImage }
+  const catalog = { ...data.home.frontmatter.catalogSection, catalogImage: data.home.fields.catalogImage }
   const books = data.books.edges
   const news = data.news.edges
 

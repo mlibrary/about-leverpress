@@ -61,7 +61,7 @@ export const query = graphql`
         googleDataStudioDescription
       }
     },
-    stories: allMarkdownRemark(filter: {frontmatter: {templateKey: {eq: "story"}}}, sort: {fields: frontmatter___date, order: DESC}, limit: 2) {
+    stories: allMarkdownRemark(filter: {frontmatter: {templateKey: {eq: "story"}}}, sort: {frontmatter: {date: DESC}}, limit: 2) {
       edges {
         node {
           id
