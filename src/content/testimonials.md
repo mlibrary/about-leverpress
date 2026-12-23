@@ -1,4 +1,5 @@
 ---
+templateKey: about-page
 title: What our authors and members say about us
 ---
 <hr class="featurette-divider">

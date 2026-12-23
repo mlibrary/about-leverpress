@@ -63,7 +63,7 @@ const Footer = () => {
               <li><Link to="/authors" className="text-light">For authors</Link></li>
               <li><Link to="/peerreview" className="text-light">Peer review</Link></li>
               <li><Link to="/awards" className="text-light">Awards and prizes</Link></li>
-              <li><Link to="/awards" className="text-light">Testimonials</Link></li>              
+              <li><Link to="/testimonials" className="text-light">Testimonials</Link></li>              
             </ul>
             <div className="footer-head scala-sans">Support Us</div>
             <ul className="list-unstyled text-small">
