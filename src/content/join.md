@@ -2,6 +2,21 @@
 templateKey: join-page
 title: Join Us
 ---
+## Direct Benefits of Membership
+
+As an investor in our mission you are supporting Diamond open access book publishing for authors at your own institution and elsewhere, but there are also direct and practical benefits to your own institution: 
+
+* You can download, and ingest into your catalog, a complete set of CC0 licensed MARC and KBART records for all our titles from a dedicated Fulcrum ftp location: ftp.fulcrum.org/Lever_Press
+* We can supply compiled quick links to all Lever titles, categorised and ready for quick download by course teachers and researchers.
+* You have access to metrics and readership location information through our built-in platform at: leverpress.org/impact
+* Your library is entitled to one free print copy of every single one of our books, on request.
+* You are entitled to receive a 50% discount on library book orders, placed directly.
+* You will appear on our website list of supporting member institutions and can also be listed on the Acknowledgments page of any books published by your own affiliated authors.
+* You have the opportunity to stand for election to Lever’s governing body, the Oversight Committee.
+* You can arrange to run publication training sessions tailored to researchers at your institution, through the in-house expertise of Sean Guynes, our Senior Acquiring Editor.
+
+\[these 👆 are drafts for now and not yet agreed. To update when they are fixed]
+
 <div class="row featurette">
     <div class="col-md-5 order-md-2">
         <h2 class="featurette-heading">The Membership Model</h2>
