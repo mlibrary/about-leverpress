@@ -17,6 +17,99 @@ As an investor in our mission you are supporting Diamond open access book publis
 
 \[these 👆 are drafts for now and not yet agreed. To update when they are fixed]
 
+## Annual fees from January 2027 onwards
+
+ <table class="table table-bordered">             
+            <caption class="scala-sans"><span class="lead text-dark">2025-2027 U.S. members pledge levels</span><br>
+            <span>For U.S. libraries, 2025-2027 contribution rates are based on an institution’s most current materials expenditures. Pledge levels have not increased since 2022.</span>
+            </caption>             
+            <thead class="scala-sans">
+                <tr>
+                    <th scope="col">Annual Library Collections Budget</th>
+                    <th scope="col">Contribution Rate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Less than $300,000</td>
+                    <td>$500 annually</td>
+                </tr>
+                <tr>
+                    <td>$300,000 - $499,999</td>
+                    <td>$2,000 annually</td>
+                </tr>
+                <tr>
+                    <td>$500,000 - $749,999</td>
+                    <td>$4,000 annually</td>
+                </tr>
+                <tr>
+                    <td>$750,000 - $1,499,999</td> 
+                    <td>$6,000 annually</td>
+                </tr>
+                <tr>
+                    <td>$1,500,000 - $2,999,999</td>
+                    <td>$8,000 annually</td>
+                </tr> 
+                <tr>
+                    <td>$3,000,000 - $5,999,999</td>
+                    <td>$10,000 annually</td>
+                </tr>
+                <tr>
+                    <td>More than $6,000,000</td>
+                    <td>$12,000 annually</td>
+                </tr>
+            </tbody>
+        </table>
+        <table class="table table-bordered">             
+            <caption class="scala-sans"><span class="lead text-dark">2025-2027 International members pledge levels</span>            
+            </caption>             
+            <thead class="scala-sans">
+                <tr>
+                    <th scope="col">Tier</th>
+                    <th scope="col">High Income</th>
+                    <th scope="col">Upper Middle Income</th>
+                    <th scope="col">Lower Middle Income</th>
+                    <th scope="col">Low Income</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Doctoral</th>
+                    <td>$6,000</td>
+                    <td>$3,600</td>
+                    <td>$1,500</td>
+                    <td>$600</td>
+                </tr>
+                <tr>
+                    <th scope="row">Master's</th>
+                    <td>$4,000</td>
+                    <td>$2,400</td>
+                    <td>$1,000</td>
+                    <td>$400</td>
+                </tr>
+                <tr>
+                    <th scope="row">Baccalaureate</th>
+                    <td>$2,000</td>
+                    <td>$1,200</td>
+                    <td>$500</td>
+                    <td>$200</td>
+                </tr>
+                <tr>
+                    <th scope="row">Associates</th>
+                    <td>$500</td>
+                    <td>$300</td>
+                    <td>$125</td>
+                    <td>$50</td>
+                </tr>                
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+
+
 <div class="row featurette">
     <div class="col-md-5 order-md-2">
         <h2 class="featurette-heading">The Membership Model</h2>
